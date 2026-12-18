@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            text-align: center;
+            background-color: lavender;
+            font-family: Arial,sans-serif;
+        }
+        h1{
+            color: Indigo;
+            font-size: 32px;
+        }
+        h2{
+            color: darkslateblue;
+            font-size: 17px;
+        }
+        p{
+            color: rebeccapurple;
+            font-size: 17px;
+        }
+        input{
+            background-color: ghostwhite;
+            color: black;
+            font-size: 15px;
+            border-radius: 5px;
+            width: 280px;
+        }
+        select{
+            background-color: ghostwhite;
+            color: darkslateblue;
+            font-size: 15px;
+            border-radius: 5px;
+            width: 310px;
+        }
+        button{
+            font-size: 20px;
+        }
+    </style>
+</head>
+<body>
+    <h1><b>Student Registration Form</b></h1>
+    <h2>Please fill in your details below</h2>
+    <hr>
+    <form action="task2.html">
+    <p><b>First Name</b></p>
+    <input type="text" id="fname" placeholder="Enter your first name">
+    <p><b>Last name</b></p>
+    <input type="text" id="flname" placeholder="Enter your Last name">
+    <p><b>Email</b></p>
+    <input type="email" id="femail" placeholder="Enter your email address" required>
+    <p><b>Phone Number</b></p>
+    <input type="tel"  id="fnum" placeholder="Enter your phone number">
+    <p><b>Roll Number</b></p>
+    <input type="number" id="roll" placeholder="Enter you roll number">
+    <p><b>Date of Birth</b></p>
+    <input type="date"  id="fdate" placeholder="DD/MM/YYYY">
+    <p><b>Departmnet</b></p>
+    <select type="text" id="fdept">
+        <option>Select Department</option>
+        <option>CSE</option>
+        <option>ECE</option>
+        <option>EEE</option>
+        <option>MECH</option>
+        <option>CIVIL</option>
+        <br>
+        </select><br>
+    <button>Register</button>
+    </form>
+</body>
+</html>

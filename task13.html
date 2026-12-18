@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JobApplicationForm</title>
+    <style>
+        body{
+            background-color: aliceblue;
+            text-align: center;
+            font-family: Arial,sans-serif;
+            margin: 0;
+            padding: 30px;
+        }
+        h1{
+            color: midnightblue;
+            font-size: 34px;
+            font-family: Georgia,serif;
+        }
+        h2{
+            color: steelblue;
+            font-size: 20px;
+            font-family: Arial,sans-serif;
+        }
+        p{
+            color: midnightblue;
+            font-size: 17px;
+            font-family: Arial,sans-serif;
+        }
+        input{
+            background-color: whitesmoke;
+            color: darkslategray;
+            font-size: 15px;
+            border-radius: 5px;
+        }
+        select{
+            background-color: whitesmoke;
+            color: midnightblue;
+            font-size: 15px;
+            border-radius: 5px;
+        }
+        textarea{
+            background-color: whitesmoke;
+            color: darkslategray;
+            font-size: 15px;
+            font-family: arial,sans-serif;
+        }
+        button{
+            background-color: steelblue;
+            color: white;
+            font-size: 17px;
+            font-family: arial,sans-serif;
+            border-radius: 20px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Job Application Form</h1>
+     <h2><i>Fill in your details to apply for a position</i></h2>
+     <p><b>Full Name</b></p>
+     <input type="text" placeholder="Enter your full name">
+     <p><b>Email</b></p>
+     <input type="email" placeholder="Enter your email address">
+     <p><b>Mobile Number</b></p>
+     <input type="tel" placeholder="Enter your mobile number">
+     <p><b>Date of Birth</b></p>
+     <input type="date" placeholder="Select your date of birth">
+     <p><b>Gender</b></p>
+     <input type="radio" name="gender" value="Male">Male
+     <input type="radio" name="gender" value="Female">Female
+     <input type="radio" name="gender" value="Other">Rather Not Say
+     <p><b>Job Roles</b></p>
+     <select name="Job Roles">
+        <option value="Select Your Job Role">Select Your Job Role</option>
+        <option value="Software Developer">Software Developer</option>
+        <option value="Web Developer">Web Developer</option>
+        <option value="Cyber Security Analyst">Cyber Security Analyst</option>
+        <option value="Data Analyst">Data Analyst</option>
+        <option value="Cloud Engineer">Cloud Engineer</option>
+        <option value="UI/UX Designer">UI/UX Designer</option>
+     </select>
+     <p><b>Skills</b></p>
+     <input type="checkbox" name="Skills" value="Java">Java
+     <input type="checkbox" name="Skills" value="Python">Python
+     <input type="checkbox" name="Skills" value="HTML">HTML
+     <input type="checkbox" name="Skills" value="CSS">CSS
+     <input type="checkbox" name="Skills" value="SQL">SQL
+     <input type="checkbox" name="Skills" value="Communication">Communication
+     <p><b>Upload CV</b></p>
+     <input type="file" name="cv" accept=".pdf">
+     <p><b>Self Introduction</b></p>
+     <textarea rows="5" cols="40" placeholder="Write About Yourself"></textarea><br>
+    <button>Submit</button><br>
+    <button>Reset</button>
+
+</body>
+</html>

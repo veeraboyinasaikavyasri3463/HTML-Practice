@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: rgb(167, 167, 255);
+            font-family: arial;
+            text-align: center;
+        }
+        h1{
+            color: gold;
+            font-family: georgia;
+            font-size: 30px;
+        }
+        h2{
+            color: white;
+            font-family: georgia;
+            font-size: 24px;
+        }
+        h3 {
+    color: DarkRed;
+    font-family: Georgia;
+    font-size: 20px;
+}
+p {
+    color: MidnightBlue;
+    font-size: 17px;
+}
+
+input, select {
+    background-color: White;
+    font-family: Arial;
+    font-size: 15px;
+}
+
+button {
+    background-color: DarkRed;
+    color: White;
+    font-family: Arial;
+    font-size: 17px;
+}
+
+    </style>
+</head>
+<body>
+    <h1>MOVIE TIME</h1>
+    <h2>Book Your favourite movie!</h2>
+    <h3>Movie Ticket Booking</h3>
+    <p><b>Full Name</b></p>
+    <input type="text" placeholder="Enter Your Name">
+    <p><b>Email</b></p>
+    <input type="email" placeholder="Enter Your Email">
+    <p><b>Mobile Number</b></p>
+    <input type="Mobile number" placeholder="Enter mobile number">
+    <p><b>Select Movie</b></p>
+    <select name="movie" id="fmovie">
+        <option value="Choose Your Movie">Choose Your Movie</option>
+        <option value="Sita Ramam">Sita Ramam</option>
+        <option value="Hi Nanna">Hi Nanna</option>
+        <option value="Jersey">Jersey</option>
+        <option value="Shyam Singha Roy">Shyam Singha Roy</option>
+        <option value="Kalki 2898 AD">Kalki 2898 AD</option>
+    </select>
+   <p><b>Show Time</b></p>
+   <input type="radio" name="time" value="10;00AM">10:00AM
+      <input type="radio" name="time" value="02:00">02:00PM <br>
+   <input type="radio" name="time" value="06:00PM">06:00PM
+      <input type="radio" name="time" value="09:00PM">09:00PM
+<p><b>Seat Preference</b></p>
+<input type="checkbox" name="seat" value="Gold">Gold
+<input type="checkbox" name="seat" value="Silver">Silver
+<input type="checkbox" name="seat" value="Platinum">Platinum
+<p><b>Select Date</b></p>
+<input type="date" placeholder="Choose date">
+<p><b>Number of Tickets</b></p>
+<select name="tickets" id="ftick">
+<option value="Select Tickets"></option>
+<option value="1">1</option>
+<option value="2">2</option>
+<option value="3">3</option>
+<option value="4">4</option>
+<option value="5">5</option>
+<option value="6">6</option>
+<option value="7">7</option>
+<option value="8">8</option>
+<option value="9">9</option>
+<option value="10">10</option>
+</select><br>
+<script>
+function showMessage() {
+    alert("Successfully Registered! Enjoy your movie!");
+}
+</script>
+<button type="submit" onclick="showMessage()">Submit</button> <br>
+<button>Reset</button>
+</body>
+</html>
