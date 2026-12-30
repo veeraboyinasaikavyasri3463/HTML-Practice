@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Student Coure Page</title>
+
+
+<style>
+    body {
+        background-color: #f2e6ff;
+        font-family: Arial;
+        text-align: center;
+    }
+
+    h1 {
+        color: purple;
+        background-color: white;
+        padding: 15px;
+    }
+
+    form {
+        background-color: white;
+        width: 70%;
+        margin: auto;
+        padding: 20px;
+        border: 2px solid purple;
+    }
+
+    h2 {
+        color: darkmagenta;
+        background-color: #eadcf5;
+        padding: 10px;
+    }
+
+    p {
+        color: #4b3869;
+        font-weight: bold;
+    }
+
+    input[type="text"],
+    input[type="number"],
+    select {
+        padding: 8px;
+        width: 40%;
+        border: 1px solid purple;
+    }
+
+    input[type="radio"],
+    input[type="checkbox"] {
+        accent-color: purple;
+    }
+
+    textarea {
+        padding: 8px;
+        border: 1px solid purple;
+    }
+
+    input[type="submit"] {
+        background-color: purple;
+        color: white;
+        padding: 10px 25px;
+        border: none;
+    }
+</style>
+
+</head>
+<body>
+    <h1>STUDENT COURSE FEEDBACK</h1>
+    <form action="return.html">
+        <h2>Student Details</h2>
+        <p>Student Name</p>
+        <input type="text" placeholder="Enter your name">
+        <p>Roll Number</p>
+        <input type="number" placeholder="Enter Your Roll number">
+        <p>Department</p>
+        <select name="dept">
+            <option>CSE</option>
+            <option>ECE</option>
+            <option>IT</option>
+            <option>EEE</option>
+        </select>
+        <p>Semester</p>
+        <select name="sem">
+            <option>1</option>
+            <option>2</option>
+            <option>3</option>
+            <option>4</option>
+            <option>5</option>
+            <option>6</option>
+            <option>7</option>
+            <option>8</option>
+        </select>
+        <h2>Course Details</h2>
+        <p>Course Name:</p>
+        <input type="text" placeholder="Enter Your course Name: ">
+        <p>Faculty Name:</p>
+        <input type="text" placeholder="Enter your Faculty Name: ">
+        <h2>Faculty Explaination</h2>
+         <input type="radio" name="explaination" value="Excellent">Excellent
+         <input type="radio" name="explaination" value="Good">Good
+         <input type="radio" name="explaination" value="Average">Average
+         <input type="radio" name="explaination" value="Poor">Poor
+         <h2>Teaching Methodology</h2>
+         <p>1.PPT presentatiom</p>
+         <input type="checkbox" name="method">1
+         <input type="checkbox" name="method">2
+          <input type="checkbox" name="method">3
+           <input type="checkbox" name="method">4
+            <input type="checkbox" name="method">5
+         <p>1.Real Time explaination</p>
+          <input type="checkbox" name="method">1
+           <input type="checkbox" name="method">2
+            <input type="checkbox" name="method">3
+             <input type="checkbox" name="method">4
+              <input type="checkbox" name="method">5
+              <p>Group Discussion</p>
+               <input type="checkbox" name="method">1
+                <input type="checkbox" name="method">2
+                 <input type="checkbox" name="method">3
+                  <input type="checkbox" name="method">4
+                   <input type="checkbox" name="method">5
+                   <p><b>OverAll rating</b></p>
+                   <select name="rate">
+                    <option>1</option>
+                     <option>2</option>
+                     <option>3</option>
+                     <option>4</option>
+                     <option>5</option>
+                   </select>
+                   <p>What did you like most about the course</p>
+                   <textarea rows="5" cols="40"></textarea>
+                   <p>What improvements do you suggest</p>
+                   <textarea rows="5" cols="40"></textarea><br>
+                   <input type="submit">
+    </form>
+</body>
+</html>
